@@ -1,0 +1,5 @@
+{
+  "name": "NetWiz: 计算机网络学习助手",
+  "description": "一个交互式的计算机网络学习平台，具有AI驱动的问答、复杂概念的漫画生成以及动态思维导图功能。",
+  "requestFramePermissions": []
+}
